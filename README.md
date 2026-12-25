@@ -91,3 +91,4 @@ docker compose -f jenkins/compose.yaml up -d --build
 The pipeline is defined in `Jenkinsfile`. It needs a Jenkins credential with ID `dockerhub` (Docker Hub username and access token).
 
 Settings: the portal reads `DATA_DIR` (default `data`) and `PORT` (default `5000`).
+Jenkins runs as a Windows service; a GitHub webhook through ngrok starts the pipeline on every push.
