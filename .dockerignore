@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+.idea
+**/__pycache__
+.pytest_cache
+data
+submissions.json
+report.json
+test-report.json
+email_body.txt
+jenkins
+screenshots
+.env

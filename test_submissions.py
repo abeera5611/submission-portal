@@ -3,7 +3,7 @@ from app import create_app
 
 @pytest.fixture
 def client(tmp_path):
-    return create_app(str(tmp_path / "s.json")).test_client()
+    return create_app(str(tmp_path)).test_client()
 
 GOOD = {"name": "Ali", "reg_no": "FA22-001", "title": "Lab 1", "url": "https://example.com/a"}
 

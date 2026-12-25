@@ -5,3 +5,6 @@ submissions.json
 report.json
 test-report.json
 email_body.txt
+data/
+.env
+results-*.xml

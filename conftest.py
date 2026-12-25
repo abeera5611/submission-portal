@@ -24,4 +24,4 @@ def pytest_sessionfinish(session, exitstatus):
         "failed": len(results) - passed,
         "status": "passed" if exitstatus == 0 else "failed",
     }
-    json.dump(report, open("report.json", "w"), indent=2)
+    json.dump(report, open(os.getenv("REPORT_PATH", "report.json"), "w"), indent=2)
